@@ -1,0 +1,9 @@
+{
+  "name": "Clinic Queue Manager",
+  "description": "A real-time clinic visit tracking and appointment booking application with live queue status, AI-powered health tips, and easy doctor scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
